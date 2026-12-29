@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "7L1HalIW",
       "slug": "weaker-spiderwebs",
-      "versionId": "zMyz3Rbg",
-      "versionNumber": "1.21.1-4.0-fabric+forge+neo",
-      "filename": "weakerspiderwebs-1.21.1-4.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/7L1HalIW/versions/zMyz3Rbg/weakerspiderwebs-1.21.1-4.0.jar",
-      "sha1": "32666082169a846e6f9d551160bd9bed4a4f0873",
-      "sha512": "5dcde1e204e8e22024b03f32ab95f25fc46ac870b97be0ae8c946e1e3ed92fcd2ccba0e9dcf889bddd2a8088ab6559eb0e5b6fbc79a22fce6be882fcc16fbe09",
-      "fileSize": 44300
+      "versionId": "9wH06hiB",
+      "versionNumber": "1.21.1-4.1-fabric+forge+neo",
+      "filename": "weakerspiderwebs-1.21.1-4.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/7L1HalIW/versions/9wH06hiB/weakerspiderwebs-1.21.1-4.1.jar",
+      "sha1": "0f81fbffec4240d42eea4e2732a189f8a1f92837",
+      "sha512": "756acbce6c55825eb1d7b45219727381c8d02fdb8c70a9176d46f4de9c6a844528bc84137fba091ed6a3ae6bcc1c30979788558d121b1d8c5efa60b82089bca8",
+      "fileSize": 44641
     }
   },
   "dependents": [],

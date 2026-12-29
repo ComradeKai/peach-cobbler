@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "Hl4ARA1z",
       "slug": "reliable-recipes",
-      "versionId": "v3t15mzv",
-      "versionNumber": "3.5.1+1.21.1-neoforge",
-      "filename": "reliable_recipes-3.5.1+1.21.1-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/Hl4ARA1z/versions/v3t15mzv/reliable_recipes-3.5.1%2B1.21.1-neoforge.jar",
-      "sha1": "454495228cf8d178decc1560734dbc1354bf5b35",
-      "sha512": "3aa8b5ba2257909b07f63686545bf29085790011b1c8a792a991c6d56b06cedf3939f9e878ae8f17eb095777a3604ec7e38f7ffd1f9842b16d6a94ddf59aba65",
-      "fileSize": 192724
+      "versionId": "3B3OMuqH",
+      "versionNumber": "4.0.0+1.21.1-neoforge",
+      "filename": "reliable_recipes-4.0.0+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Hl4ARA1z/versions/3B3OMuqH/reliable_recipes-4.0.0%2B1.21.1-neoforge.jar",
+      "sha1": "ab012b4b129225e962c24ec8a87aed8193a96d17",
+      "sha512": "d4b5ef35c8ca97666989d53477411d662ab4bac002a460b768d2557e07f030574c65f72dfea6034cffa2246fba40117f4f53c249bf3626a60ae1c66ca6c33e94",
+      "fileSize": 225929
     }
   },
   "dependents": [

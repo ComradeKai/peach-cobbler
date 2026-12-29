@@ -138,6 +138,7 @@
 		replace_in_loot_tables = "NONE"
 		#Leads can be tied to ropes
 		lead_knots = true
+		broken_by_arrows = true
 
 	[functional.jar]
 		enabled = true
@@ -332,6 +333,7 @@
 	candle_holder = true
 	fire_pit = true
 	wicker_fence = true
+	redstone_lantern = true
 
 	[building.spider_head]
 		enabled = true
@@ -513,7 +515,6 @@
 
 [tools]
 	candy = false
-	stasis = false
 	altimeter = true
 	confetti_popper = true
 
@@ -673,6 +674,14 @@
 	[tools.antique_ink]
 		enabled = true
 
+	[tools.enchantments]
+		#Slingshot projectiles ignore gravity
+		stasis = true
+		#Quivers and lunch baskets pick a random slot
+		whimsy = true
+		#Quivers and lunch baskets cycle to the next slot
+		carousel = true
+
 [general]
 	#Allowed Values: ALWAYS, CACHED, CACHED_ZIPPED, NEVER
 	dynamic_assets_generation_mode = "CACHED"
@@ -695,7 +704,7 @@
 	raked_gravel = true
 
 	[tweaks.ai_tweaks]
-		#Allows pillagers to use cannon boats. Add more entities to the 'supplementaries:can_use_cannon_boat' tag to allow them to use cannon boats as well
+		#Allows pillagers to use cannon boats. Add more entities to the 'supplementaries:can_use_cannon_boats' tag to allow them to use cannon boats as well
 		pillagers_use_cannon_boats = true
 		#Allows mobs (like raiders and endermen) to dismount from boats when on land. Add more entities to the 'supplementaries:can_dismount_boats' tag to allow them to dismount as well
 		smart_boat_dismount = true
@@ -776,7 +785,7 @@
 	[tweaks.placeable_books]
 		#Allow books and enchanted books to be placed on the ground
 		enabled = true
-		#Allow all books to be placed both vertically and horizontally
+		#Allow all books to be placed both vertically and horizontally. Look down to lay them flat
 		mixed_books = false
 
 	[tweaks.zombie_horse]
@@ -818,6 +827,12 @@
 		# Default: 0.15
 		# Range: 0.0 ~ 1.0
 		chance_per_slime_size = 0.15
+		#Makes Environmental mud balls apply a muddy version of the slimed effect (Environmental only)
+		environmental_mud_ball_compat = true
+		#Duration of the muddy effect in ticks. Longer than slimed since mud balls fly shorter
+		# Default: 600
+		# Range: 0 ~ 2000
+		mud_ball_duration = 600
 
 	[tweaks.clock_and_compass]
 		#Allow to right click with a clock to display current time in numerical form

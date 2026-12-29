@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "gUdYw8o3",
       "slug": "contraption-lights",
-      "versionId": "b48miEqp",
-      "versionNumber": "1.5.6",
-      "filename": "contraption-lights-neoforge-1.21.1-1.5.6.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/gUdYw8o3/versions/b48miEqp/contraption-lights-neoforge-1.21.1-1.5.6.jar",
-      "sha1": "c00a8703f2ac3ace8c27d7e30484d00835961069",
-      "sha512": "f5edcbcecba089f86692543ee83005357e730283996ad66a5359d122086838810fb99c3389cbd8de479f079cdaba76c33a7d4b77bb04fbf8bc604652af9d7cbf",
-      "fileSize": 941983
+      "versionId": "QkXfeIGz",
+      "versionNumber": "1.6.3",
+      "filename": "contraption-lights-neoforge-1.21.1-1.6.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/gUdYw8o3/versions/QkXfeIGz/contraption-lights-neoforge-1.21.1-1.6.3.jar",
+      "sha1": "021e765ddafb4dae53b109f4e80404aea4ae1198",
+      "sha512": "9685f915c74b7669badc8a6ca09adc158d0d592dc973cb173384c05159d1e27f83a983b75028d772e092a1d2295ec9ed4ffbfe1710cc62db49fd4730d390febf",
+      "fileSize": 1061109
     }
   },
   "dependents": [],

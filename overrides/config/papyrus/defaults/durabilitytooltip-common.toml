@@ -1,0 +1,23 @@
+# The defaults Papyrus last wrote 'durabilitytooltip-common.toml' with.
+# Used to tell values left at their default from changed ones; don't edit this file.
+
+[Client]
+    tooltipStyle = "NUMBERS"
+
+    showTooltipHint = true
+
+    addEmptyLine = false
+
+    tooltipColorStyle = "VARYING"
+
+    baseTooltipColor = "GRAY"
+
+    onlyVanillaTools = false
+
+    showWhenFull = true
+
+    showWhenBroken = true
+
+    replaceAdvancedTooltip = false
+
+    blackListedMods = "tconstruct,supplementaries"

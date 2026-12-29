@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "lVP9aUaY",
       "slug": "cobblemon-tim-core",
-      "versionId": "x9cDmpSo",
-      "versionNumber": "1.8.4-neoforge-1.37.0",
-      "filename": "timcore-neoforge-1.8.4-1.37.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/lVP9aUaY/versions/x9cDmpSo/timcore-neoforge-1.8.4-1.37.0.jar",
-      "sha1": "c295944f8583076463da060a00b0550c3dec7f76",
-      "sha512": "df28a977787e8bd398a4e7074c9b7ab952a1c3c573e541fab5830b33ffe178fa274e653bee78dc89872deaa300a0b0277637c8595d0ba8f6bd8770a8c4722c1a",
-      "fileSize": 338776
+      "versionId": "XG1FQZgC",
+      "versionNumber": "1.8.4-neoforge-1.38.1",
+      "filename": "timcore-neoforge-1.8.4-1.38.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/lVP9aUaY/versions/XG1FQZgC/timcore-neoforge-1.8.4-1.38.1.jar",
+      "sha1": "ffe5dc14bc60b19388b1ada6c8044926038535fe",
+      "sha512": "2b7145f4e96f12871e9743c7ffc6cc0b79e684cec8ceaa194e433ac1795fe39ce6b79ecd8ad5415e07c40c882774df5854cc6544f6821970f55b6c91f8b78f8a",
+      "fileSize": 346217
     }
   },
   "dependents": [

@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "vvgTqF0n",
       "slug": "offgrid",
-      "versionId": "9gwNFgT8",
-      "versionNumber": "1.0.6+1.21.1-neoforge",
-      "filename": "offgrid-neoforge-1.0.6+1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/vvgTqF0n/versions/9gwNFgT8/offgrid-neoforge-1.0.6%2B1.21.1.jar",
-      "sha1": "b7083481016df94b1d799752045637dfe70310b7",
-      "sha512": "f29983425fe37dde72c38916da34dc3ba482055cace9927ade446d3f0f0e14908385c7b4ab63c020e335b000146ccfe45eeb051cfdf39db0e53d66170cdabdf3",
-      "fileSize": 838905
+      "versionId": "NGs1VtJL",
+      "versionNumber": "2.0.0+1.21.1-neoforge",
+      "filename": "offgrid-neoforge-2.0.0+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/vvgTqF0n/versions/NGs1VtJL/offgrid-neoforge-2.0.0%2B1.21.1.jar",
+      "sha1": "051988d3f56fac8091970305376a3e143d18c6f1",
+      "sha512": "e98f96b1d13bbba528f4a4d86a2f1e0ee6043ef8d683f61b7d2f3446eba23e5d472673bca2d6f64ff17f80a6a0cd08a401ff54d71810b4f7573fba60e097b2ba",
+      "fileSize": 980958
     }
   },
   "dependents": [],

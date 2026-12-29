@@ -8,16 +8,19 @@
     "modrinth": {
       "id": "3qAYkBMB",
       "slug": "polytone",
-      "versionId": "KrxDRy6G",
-      "versionNumber": "1.21-5.0.3",
-      "filename": "polytone-1.21-5.0.3-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/3qAYkBMB/versions/KrxDRy6G/polytone-1.21-5.0.3-neoforge.jar",
-      "sha1": "d9333d78e587e16dc0b822f194e45f347c3b39ed",
-      "sha512": "a921bdafcdb68016d06028de3e093f8e2b615c3575b2389ef6f8a972eea86791d965c013c63004d036402bab4681a270867adee60a112e4ebae33ea6b9897a47",
-      "fileSize": 1753307
+      "versionId": "1qsggE4e",
+      "versionNumber": "1.21-5.3.11",
+      "filename": "polytone-1.21-5.3.11-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/3qAYkBMB/versions/1qsggE4e/polytone-1.21-5.3.11-neoforge.jar",
+      "sha1": "f6943c5ad6e011c1dc6de916d688141a58af60be",
+      "sha512": "21542d7bffe05454921d8b9793a38fb36dbf23bca8d95e4fb5720cae38834c5ecc403d2c47f6bf29b974c2d73a4a63b80f53b5e33cad64cd2127001fe028e3fe",
+      "fileSize": 1970553
     }
   },
   "dependents": [],
+  "optionalDependents": [
+    "vvgTqF0n"
+  ],
   "clientSide": "required",
   "serverSide": "unsupported"
 }

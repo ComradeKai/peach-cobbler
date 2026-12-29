@@ -17,4 +17,5 @@
   "lockToPlayer": false,
   "blacklist": [],
   "whitelist": [],
-  "notifyPlayer": false
+  "notifyPlayer": true
+}

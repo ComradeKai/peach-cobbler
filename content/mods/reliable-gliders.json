@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "pVIWsXir",
       "slug": "reliable-gliders",
-      "versionId": "HFLhMfNC",
-      "versionNumber": "1.4.1-1.21.1-neoforge",
-      "filename": "reliable_gliders-neoforge-1.21.1-1.4.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/pVIWsXir/versions/HFLhMfNC/reliable_gliders-neoforge-1.21.1-1.4.1.jar",
-      "sha1": "899219e59e9ec861d200ceef43e77c5ab8d71ea7",
-      "sha512": "500cb3b309c9a265a8d4f97992e37896fec85e92df121c1eb798fc896f379beb8ba0815c54aa1f0c1a22d2353573868dcee8be957b95761b57610a73e11de009",
-      "fileSize": 60923
+      "versionId": "xMpRGqA5",
+      "versionNumber": "2.2.3+1.21.1-neoforge",
+      "filename": "reliable_gliders-2.2.3+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/pVIWsXir/versions/xMpRGqA5/reliable_gliders-2.2.3%2B1.21.1-neoforge.jar",
+      "sha1": "7155ceeda41f8bf43e031852eeb4a72168cd46c3",
+      "sha512": "64ebf2dcb59aa349d1184cbf0bc0acd3d9d05bc7c4f47011c8e3faa1c10bb492a226b7e44bbde22780a9b1649051332168938753702f0924fb349739fe9b3f8b",
+      "fileSize": 67470
     }
   },
   "dependents": [],

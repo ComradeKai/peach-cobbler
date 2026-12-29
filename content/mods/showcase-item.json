@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "P5Jjjezm",
       "slug": "showcase-item",
-      "versionId": "AD6eBCKn",
-      "versionNumber": "1.21.1-1.1.0",
-      "filename": "showcaseitem-1.21.1-1.1.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/P5Jjjezm/versions/AD6eBCKn/showcaseitem-1.21.1-1.1.0.jar",
-      "sha1": "3c002b0da441a752c83a2282730a1ce597a4018f",
-      "sha512": "b8997536da878294201c042dd90bde2609ac315b31e0cb11267224dad24050e50b26575c6dbd8c9a941d13c5cbc14c4f417696469d2cc8fbc2b3553db44b437a",
-      "fileSize": 19759
+      "versionId": "8SXUK6tt",
+      "versionNumber": "1.21.1-1.1.1",
+      "filename": "showcaseitem-1.21.1-1.1.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/P5Jjjezm/versions/8SXUK6tt/showcaseitem-1.21.1-1.1.1.jar",
+      "sha1": "3e91c5a16b87ae5bb92b72d72b6050f3de1dda9b",
+      "sha512": "bbc946c1fc63a99df7fea03c330907a61770663bd34bbd7aef06dadeb2dda27d52c8a58e2b5f4b6028484070eb5d343c7be32d9f4912585ed5563d0bb29b629c",
+      "fileSize": 20661
     }
   },
   "dependents": [],

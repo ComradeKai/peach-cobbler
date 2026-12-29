@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "MBAkmtvl",
       "slug": "balm",
-      "versionId": "CquiaiDj",
-      "versionNumber": "21.0.66+neoforge-1.21.1",
-      "filename": "balm-neoforge-1.21.1-21.0.66.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/MBAkmtvl/versions/CquiaiDj/balm-neoforge-1.21.1-21.0.66.jar",
-      "sha1": "dd3606a349f4a3c8fb5bd0ab22905675c02b0d74",
-      "sha512": "0262d51c0e931d10c3dccefb3b5426a1622edecab243d4b15dce07a23309641370184776739765067d292d808242d088c6fbf249762689824eff9ba42c2d1e63",
-      "fileSize": 783793
+      "versionId": "b9HO7oBA",
+      "versionNumber": "21.0.68+neoforge-1.21.1",
+      "filename": "balm-neoforge-1.21.1-21.0.68.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/MBAkmtvl/versions/b9HO7oBA/balm-neoforge-1.21.1-21.0.68.jar",
+      "sha1": "be8a1146d9d551edb115096c3045711360775fb0",
+      "sha512": "a581c766b6a286e8534f7a5a18d12850e24f7665daa4a74c39bfb44c44cc93ba2b1e6f8ee3ef621040fde4436f17ab15a43741668eeee8f1b4774e0a99a0c760",
+      "fileSize": 786009
     }
   },
   "dependents": [

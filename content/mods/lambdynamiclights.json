@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "yBW8D80W",
       "slug": "lambdynamiclights",
-      "versionId": "ksaGCvSu",
-      "versionNumber": "4.8.11+1.21.1",
-      "filename": "lambdynamiclights-4.8.11+1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/yBW8D80W/versions/ksaGCvSu/lambdynamiclights-4.8.11%2B1.21.1.jar",
-      "sha1": "7b5afc75a094b4e8a7118f9856eec959b10f2422",
-      "sha512": "0286076e8b2922dfbe90cd4544a0d16e6d07d7249c732a37479ea4281e9cf96c86dd2e1ce5261489bd5553ceba33044bc550a04b9eb582645eb97f15c9c6a64c",
-      "fileSize": 2023375
+      "versionId": "bOIG2u1l",
+      "versionNumber": "4.8.12+1.21.1",
+      "filename": "lambdynamiclights-4.8.12+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12%2B1.21.1.jar",
+      "sha1": "cd1eb6e8f291c73a8ab8c694634348a99b6678f3",
+      "sha512": "53015918a84822896fb86bcd43e0d15c4e8550c157299463f2069b031a04ae41412028f5b57ec42814fd18c694a1735fc1f6ccc9647a00fdcb15033f9e7a0948",
+      "fileSize": 2023379
     }
   },
   "dependents": [],

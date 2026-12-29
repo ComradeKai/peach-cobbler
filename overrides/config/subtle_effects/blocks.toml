@@ -68,6 +68,7 @@ rainWaterRipples = true
 rainWaterRipplesDensity = 0.35
 underwaterBlockBreakBubbles = true
 decoratedPotsSpawnBubbles = true
+decoratedPotsInteractionBubbles = true
 openingBarrelsSpawnsBubbles = true
 openingChestsSpawnsBubbles = true
 chestsOpenRandomlyUnderwaterFrequency = 5
@@ -85,6 +86,7 @@ magmaFrostWalkerSteam = true
 magmaFrostWalkerSounds = true
 redstoneRailDustParticles = true
 itemEnchantedParticlesDisplayType = "GLYPHS"
+improvedWitherRoseParticles = true
 
 [sparks]
 removeVanillaCampfireSparks = true

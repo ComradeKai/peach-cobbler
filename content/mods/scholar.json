@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "fX4dIQCo",
       "slug": "scholar",
-      "versionId": "K54Fcd9w",
-      "versionNumber": "1.2.5",
-      "filename": "scholar-neoforge-1.21.1-1.2.5.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/fX4dIQCo/versions/K54Fcd9w/scholar-neoforge-1.21.1-1.2.5.jar",
-      "sha1": "4e0e2e77444742675841371a9943ac1746b4962c",
-      "sha512": "b4999a8bc92e1ffd1e0073a1039593d02f59fa1eabcdd9ce618b19cb5deb931dffdccba355449ee510c54eee16d4a27ee8799c28f449d057db04c364451403f5",
-      "fileSize": 927258
+      "versionId": "HyAU2rtB",
+      "versionNumber": "1.2.11",
+      "filename": "scholar-neoforge-1.21.1-1.2.11.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/fX4dIQCo/versions/HyAU2rtB/scholar-neoforge-1.21.1-1.2.11.jar",
+      "sha1": "1626f5fca6bc5a45d315b97eda1420d5397a306f",
+      "sha512": "96eb2145b2ed2da57530b9cf9bb657461b619947c426694706a8ca0ac1f040395f471fcbe93224f95de38b42fd9060300d0e61c3ab93f6aba4769cb7d66f2c64",
+      "fileSize": 927710
     }
   },
   "dependents": [],

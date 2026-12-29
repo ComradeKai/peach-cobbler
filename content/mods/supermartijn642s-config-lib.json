@@ -1,5 +1,5 @@
 {
-  "name": "SuperMartijn642's Config Lib",
+  "name": "Papyrus Config Library",
   "side": "auto",
   "explicit": false,
   "disabled": false,
@@ -7,14 +7,14 @@
   "sources": {
     "modrinth": {
       "id": "LN9BxssP",
-      "slug": "supermartijn642s-config-lib",
-      "versionId": "qKL9jM75",
-      "versionNumber": "1.1.8-neoforge-mc1.21",
-      "filename": "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/LN9BxssP/versions/qKL9jM75/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
-      "sha1": "07452242e389975e8a88b97066f4bae6a4ebe574",
-      "sha512": "768d8ca178c5e653986f5131b7aeb7fa57ce7d32c16ed399ced01b273565a2b640130c55c7092747efeff40dbb0348876b18b415f59b0d16dd2c7f32f1798ce2",
-      "fileSize": 207514
+      "slug": "papyrus-config-lib",
+      "versionId": "uZLakkSz",
+      "versionNumber": "1.0.0-neoforge-mc1.21",
+      "filename": "papyrus-1.0.0-neoforge-mc1.21.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/LN9BxssP/versions/uZLakkSz/papyrus-1.0.0-neoforge-mc1.21.jar",
+      "sha1": "923c436dbfc09d4c92f7bfa944645b04d15fb187",
+      "sha512": "1de316399d9bc4804af443ddb31952527ae038e7b70d23c5afe35cc054703fbb65d40c2b0ae1d6ad5bb5401d9743cab1285b0aeaeb4d1fd2bf92246f0bda6370",
+      "fileSize": 1041545
     }
   },
   "dependents": [

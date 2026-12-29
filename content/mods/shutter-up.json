@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "xaH4PQRj",
       "slug": "shutter-up",
-      "versionId": "TD1eSiAd",
-      "versionNumber": "1.2.1-1.21.1-neoforge",
-      "filename": "shutterup-neoforge-1.21.1-1.2.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/xaH4PQRj/versions/TD1eSiAd/shutterup-neoforge-1.21.1-1.2.1.jar",
-      "sha1": "a63264a3c4af56ae4fb7f09436e7f1e84baf7837",
-      "sha512": "bfa0f4946a4bfd2ce0836a5b2a78b58c672a86305552de7c0d39e01417d421818413fd1c392d02b10455c309ecfc85d2cb9922ba6fc079aad6aa3f94cc14f9c8",
-      "fileSize": 263842
+      "versionId": "UCWrKz9L",
+      "versionNumber": "2.0.0-1.21.1-neoforge",
+      "filename": "shutterup-neoforge-1.21.1-2.0.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/xaH4PQRj/versions/UCWrKz9L/shutterup-neoforge-1.21.1-2.0.0.jar",
+      "sha1": "b67e592a8d700c47434de485df429d531121e620",
+      "sha512": "46d24cd786f5928f8692094e11d8ca68f406bc19694a4664758596a95be1a25ecea6a5848f2403b52362ec0fa13b64da82fb84faed4f95417c4f4c6185781d83",
+      "fileSize": 267383
     }
   },
   "dependents": [],

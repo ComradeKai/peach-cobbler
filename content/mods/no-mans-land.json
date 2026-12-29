@@ -1,0 +1,23 @@
+{
+  "name": "No Man's Land",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "kjZCvAn6",
+      "slug": "no-mans-land",
+      "versionId": "qwkcwlmF",
+      "versionNumber": "1.6.5",
+      "filename": "nomansland-1.6.5.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/kjZCvAn6/versions/qwkcwlmF/nomansland-1.6.5.jar",
+      "sha1": "54be122aaf55a0d573f0b87192759534792ada6c",
+      "sha512": "24966d3bba9707d68f577dc890046990609076ffad1a0f6616cd1edad3cbca024fb8852a96222080cec2e6e03458d4d2ea4072d789d4d3f9f11c463d44f02488",
+      "fileSize": 31757869
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

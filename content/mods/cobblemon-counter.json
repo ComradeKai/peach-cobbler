@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "rj8uLYP4",
       "slug": "cobblemon-counter",
-      "versionId": "SAAj8IGU",
-      "versionNumber": "1.8.4-neoforge-1.9.4",
-      "filename": "counter-neoforge-1.8.4-1.9.4.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/rj8uLYP4/versions/SAAj8IGU/counter-neoforge-1.8.4-1.9.4.jar",
-      "sha1": "77bdba426fbf7542925ba8cd81dd07937fd8ef33",
-      "sha512": "333453e8bb958e031543cd9eb235e654496074699a774b78d9dde39f87c7e06ccc43dfcc88eb81ee3190c8b9e9b449fa8ea34fced3fecc6e597c5b0e60b7b075",
-      "fileSize": 166055
+      "versionId": "VGfT8Xyk",
+      "versionNumber": "1.8.4-neoforge-1.9.5",
+      "filename": "counter-neoforge-1.8.4-1.9.5.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/rj8uLYP4/versions/VGfT8Xyk/counter-neoforge-1.8.4-1.9.5.jar",
+      "sha1": "a44c2f3dc1378cb4ec7495cbf5e93c92246494db",
+      "sha512": "d8503df8f899bb0db59b70f6337c08fe2fcacead6052beb66f6a05c859a5484c0144c8c9630d1a0f0287e6f7a012a8b9443c5ff4f68df86a421561306795ff38",
+      "fileSize": 167670
     }
   },
   "dependents": [

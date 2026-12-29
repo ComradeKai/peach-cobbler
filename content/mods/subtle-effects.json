@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "4q8UOK1d",
       "slug": "subtle-effects",
-      "versionId": "LKvZcuE0",
-      "versionNumber": "1.15.0",
-      "filename": "SubtleEffects-neoforge-1.21.1-1.15.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/4q8UOK1d/versions/LKvZcuE0/SubtleEffects-neoforge-1.21.1-1.15.0.jar",
-      "sha1": "a63fdd1444bd12172b79e0ba797a36e54ce0d684",
-      "sha512": "0bfaeb859f865cb3a68c6dff713ea45d7e38fb4f7b05c5ac6f5acf83163ae9ce0d910c704a89857dcbb4308480de1aa125a2cd5a243c946d5208ba1108b3f61c",
-      "fileSize": 3439842
+      "versionId": "1Cj3QYAu",
+      "versionNumber": "1.15.3",
+      "filename": "SubtleEffects-neoforge-1.21.1-1.15.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/4q8UOK1d/versions/1Cj3QYAu/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
+      "sha1": "886b352836f2453ed73e6b7b3142fdf34a6cdd72",
+      "sha512": "cdd70d36cd2837cf97b61c276b085d1517e3a4c04e495aa0da7f48af989900853f6e8ac248351d78b062bd08be7cbabc0826299e5d3afa44d94f38dc4cb83b53",
+      "fileSize": 3477966
     }
   },
   "dependents": [],

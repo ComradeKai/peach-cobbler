@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "9s6osm5g",
       "slug": "cloth-config",
-      "versionId": "izKINKFg",
-      "versionNumber": "15.0.140+neoforge",
-      "filename": "cloth-config-15.0.140-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar",
-      "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2",
-      "sha512": "aaf9b010955b8cd294e5a92f069985b18729fd5e2cf22d351f1dff9680f15488688803ec41e77e941cbde130ceb535014ca4c868047d80ab69c2d508e216654d",
-      "fileSize": 1163890
+      "versionId": "hKRoaPL6",
+      "versionNumber": "15.0.166+neoforge",
+      "filename": "cloth-config-15.0.166-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar",
+      "sha1": "f884a24fd4ff2f6ad94bc6524e5a03611f4eeb28",
+      "sha512": "4060291c22073df88e5f79e5f458dc9f3b98ac70d4ea4f13f18bf774a8b18edba7e4c2cb7d9a6ecde28e688164fac9d4e61296f1fc1df28ac80576337392e1ac",
+      "fileSize": 1164704
     }
   },
   "dependents": [
@@ -24,7 +24,6 @@
   "optionalDependents": [
     "51BNNAng",
     "GVh7zzwG",
-    "PKoLkD98",
     "k9OKXOrZ",
     "qyVF9oeo"
   ],

@@ -1,0 +1,25 @@
+{
+  "name": "Asphodel API",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "ZLBHdIxU",
+      "slug": "asphodel-api",
+      "versionId": "pXseeBWB",
+      "versionNumber": "1.5.1+1.21.1-neoforge",
+      "filename": "asphodel_api-1.5.1+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ZLBHdIxU/versions/pXseeBWB/asphodel_api-1.5.1%2B1.21.1-neoforge.jar",
+      "sha1": "4198fb7c005b62e5bc759d3aed43f520fbd429e6",
+      "sha512": "2bfa1f11c3d31a70cdcd20ffa7cf15fb25c1fa165b22befc5f6ccf385305ecebcee8daf1876a94c2b800cd6ec1008948b442c5498f177c970d88f31ca13913cd",
+      "fileSize": 463604
+    }
+  },
+  "dependents": [
+    "PKoLkD98"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "twkfQtEc",
       "slug": "moonlight",
-      "versionId": "fAIfWX6M",
-      "versionNumber": "1.21.1-3.7.2",
-      "filename": "moonlight-1.21.1-3.7.2-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/twkfQtEc/versions/fAIfWX6M/moonlight-1.21.1-3.7.2-neoforge.jar",
-      "sha1": "0da45e6bc941f4b9b18dda24f8d047431ddc7226",
-      "sha512": "b4e8efba91e5f46729928335cce8952ad70af3e33b851e8cf4887a24346f7bbdfe3609f8cc482f76a715aa050bf39e7048ee97b33183e5c358f149bc3678183c",
-      "fileSize": 2299162
+      "versionId": "KHSPaB1X",
+      "versionNumber": "1.21.1-3.9.12",
+      "filename": "moonlight-1.21.1-3.9.12-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/twkfQtEc/versions/KHSPaB1X/moonlight-1.21.1-3.9.12-neoforge.jar",
+      "sha1": "2460b0a85cd59d0e1c916c4864030b0b56b42747",
+      "sha512": "b9f1df11c479db9ff9a34bf1e84008c1d7de508b9a5924abaae17b846e2183dffa425f95ceed5414676583abe7b22e47f53f0ad3d2e593e12eb88c73e24e14e8",
+      "fileSize": 2397437
     }
   },
   "dependents": [

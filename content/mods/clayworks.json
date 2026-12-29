@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "1iicrEO3",
       "slug": "clayworks",
-      "versionId": "SpFNxWZa",
-      "versionNumber": "4.0.3",
-      "filename": "clayworks-1.21.1-4.0.3.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/1iicrEO3/versions/SpFNxWZa/clayworks-1.21.1-4.0.3.jar",
-      "sha1": "e57792898117777a09b04cb29bbceb2d88fbc7f6",
-      "sha512": "e98006b95823377ec409ef352242b6d814f2a7cd7cfb42bfbb555aeb2d2a16b6d3bf3cdeaa14e9f7a32b3d1d3b59b1f2035ee2505aaf5d187c144124a3460074",
-      "fileSize": 1436093
+      "versionId": "9y0rYLZP",
+      "versionNumber": "4.0.4",
+      "filename": "clayworks-1.21.1-4.0.4.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/1iicrEO3/versions/9y0rYLZP/clayworks-1.21.1-4.0.4.jar",
+      "sha1": "c8aa513d7e5c70154e1ebd7980c52573a9785e7b",
+      "sha512": "a780b22331ff67d6924e54c9dc40ad54354b967f5567b5836c4bdbc16f1a84a583a5a98e479a41c2211c18ef357aeabb625a45b2e27291638227c38510c64d23",
+      "fileSize": 1439011
     }
   },
   "dependents": [],

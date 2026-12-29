@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "eiktJyw1",
       "slug": "every-compat",
-      "versionId": "yWh6uzwg",
-      "versionNumber": "1.21-2.11.53",
-      "filename": "everycomp-1.21-2.11.53-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/eiktJyw1/versions/yWh6uzwg/everycomp-1.21-2.11.53-neoforge.jar",
-      "sha1": "eb94e56e450355508b2c569e26277ca984ec5016",
-      "sha512": "b21703a59cad75445dbcfa1849976aecf6730eddc5a29aec2fe379c135108ad7d8010a77317d0f0bcff93629bbef3a5701602a7e443f59126e4431bcef7030f8",
-      "fileSize": 2640290
+      "versionId": "9lmsCFJb",
+      "versionNumber": "1.21-2.11.66",
+      "filename": "everycomp-1.21-2.11.66-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/eiktJyw1/versions/9lmsCFJb/everycomp-1.21-2.11.66-neoforge.jar",
+      "sha1": "560a4b1e8eeaf6117cc74e491188ead74d41a9d2",
+      "sha512": "e71989ebd32a8208b0a923a17526cd4617267d7a65da136b7a22bda9c74d3a38219eeb2437454559f1ad0319dea7323d9496b6212b65484faf5ee9fea746adeb",
+      "fileSize": 2484088
     }
   },
   "dependents": [],

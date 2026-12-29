@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "3dsI6Hle",
       "slug": "stormies-spiders",
-      "versionId": "66uh8Po8",
-      "versionNumber": "3.3.2-neoforge",
-      "filename": "stormiespiders-neoforge-1.21.1-3.3.2.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/3dsI6Hle/versions/66uh8Po8/stormiespiders-neoforge-1.21.1-3.3.2.jar",
-      "sha1": "caa4f6c7b6f3da6bca54f189d7dd25b1149660f8",
-      "sha512": "b1ef9743c0a66712d167d8cffb28564c02ac4f4c44f6e7e35807cc2597b47395865bb5e78c9b1acae9a9deb18cfec6188bcd0a3c62679c59010c060bb7b27033",
-      "fileSize": 1634800
+      "versionId": "IIHKr914",
+      "versionNumber": "3.3.3-neoforge",
+      "filename": "stormiespiders-neoforge-1.21.1-3.3.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/3dsI6Hle/versions/IIHKr914/stormiespiders-neoforge-1.21.1-3.3.3.jar",
+      "sha1": "d6c7d560016c24adee8d32d06d468b69a2f355bc",
+      "sha512": "9208ed33dc620bcc3f55d16781466001e7bcad0d243566f6ca14d3dc575d5b7039e49339f8a30de38a698524f9b6875dcbb0545c25d77eedfc07cdc470193914",
+      "fileSize": 1635445
     }
   },
   "dependents": [],

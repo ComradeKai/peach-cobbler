@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "ItRzabx0",
       "slug": "modulation",
-      "versionId": "hhHBAJKr",
-      "versionNumber": "3.6.3-1.21.1-neoforge",
-      "filename": "modulation-neoforge-1.21.1-3.6.3.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/ItRzabx0/versions/hhHBAJKr/modulation-neoforge-1.21.1-3.6.3.jar",
-      "sha1": "5dc3456dd177d71052416fc422588540eca77cb8",
-      "sha512": "03916b629dcda7fd663b1afd8bb97f66a762c07790a93a5864c2463b557f7014caa9009280ee82531f0c0f4e547e68c69a60a44e493406f23437564fb0b990e0",
-      "fileSize": 515989
+      "versionId": "jcUjRHim",
+      "versionNumber": "5.0.3+1.21.1-neoforge",
+      "filename": "modulation-5.0.3+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ItRzabx0/versions/jcUjRHim/modulation-5.0.3%2B1.21.1-neoforge.jar",
+      "sha1": "b2f07cfdd5cbed75e7b2d30650c229bdfcedcbf9",
+      "sha512": "0eb162b72fa97645ce02ef1bd1fd13908de8935859c29da0236025850f0398b53894d434413dd2311f499b371db6394498ecc7e17e29a9fa485cbf436d0240be",
+      "fileSize": 556035
     }
   },
   "dependents": [],

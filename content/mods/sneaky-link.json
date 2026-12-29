@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "tah8XIYc",
       "slug": "sneaky-link",
-      "versionId": "TgobBxWg",
-      "versionNumber": "3.0.0",
-      "filename": "sneaky_link-3.0.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/tah8XIYc/versions/TgobBxWg/sneaky_link-3.0.0.jar",
-      "sha1": "088f7d489f6b43ca6585c50997306368538a6f20",
-      "sha512": "77bc2f216f1ac30f8c0849d76361bd1bd6a1b77531e779fe002ccb689a61afce26d5f9499dc816c8fa3b7a3e40737c18772379393a13a118ce877dfe56b05b02",
-      "fileSize": 1905066
+      "versionId": "EksuzMzZ",
+      "versionNumber": "3.1.0",
+      "filename": "sneaky_link-3.1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/tah8XIYc/versions/EksuzMzZ/sneaky_link-3.1.0.jar",
+      "sha1": "ad6d711835043c2d788beea2862cb72b10d037f8",
+      "sha512": "d03c1078c2bdd06927df294a8670f2bd03b85330b67c65d3167f21d97f57be7f75f5251d7322d37ef4eff0eacfcb9d0fc84f7dd732f317ed43122a8b3242c9e8",
+      "fileSize": 1905506
     }
   },
   "dependents": [],
